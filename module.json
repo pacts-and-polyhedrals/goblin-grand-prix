@@ -1,0 +1,23 @@
+{
+  "id": "goblin-grand-prix",
+  "title": "Amazing Mazes AM-025: The Goblin Grand Prix",
+  "description": "<p>The Goblin Grand Prix as a self-building racing labyrinth, for Imagi-Nations or 5e. The festival paddock, pit lane and changing circuit lay themselves on the Labyrinth engine's tiles as the crew reaches each fork; branch faces change and swap slots between laps. The race engine runs the Racing Handbook: crew roles, pace, heat, integrity, boosts, gadgets, keystones, pits, rivals, the red flag. The finale runs the Overdrive Engine's stations, phases, safety clock and priority puzzle. Every location has a room card and journal, six tactical maps come with creatures for your tier, and the players' Crew Folder fills as they discover. A garage carries the crew's vehicle, damage and career from race to race; vehicle classes and rival fields change as the party levels up; the Interplanar Racing Federation league scores every race on the road to the Planar Championship.</p>",
+  "version": "1.0.0",
+  "authors": [{ "name": "Asmo, Pacts & Polyhedrals (Ben Vale)", "url": "https://www.patreon.com/pactsandpolyhedrals" }],
+  "compatibility": { "minimum": "14", "verified": "14.364" },
+  "relationships": {
+    "systems": [
+      { "id": "imagi-nations", "type": "system", "compatibility": { "minimum": "1.26.1" } },
+      { "id": "dnd5e", "type": "system", "compatibility": { "minimum": "4.0.0" } }
+    ],
+    "recommends": [{ "id": "pp-trap-forge", "type": "module", "reason": "In 5e worlds, the Grand Prix's hazards appear in Trap Forge's preset list." }]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/gp.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "socket": true,
+  "flags": { "canUpload": false },
+  "url": "https://github.com/pacts-and-polyhedrals/goblin-grand-prix",
+  "manifest": "https://github.com/pacts-and-polyhedrals/goblin-grand-prix/releases/latest/download/module.json",
+  "download": "https://github.com/pacts-and-polyhedrals/goblin-grand-prix/releases/download/v1.0.0/goblin-grand-prix.zip"
+}

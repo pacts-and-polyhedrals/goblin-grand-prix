@@ -1,0 +1,115 @@
+/* The Goblin Grand Prix — chat cards, journals and the panel (the Labyrinth engine's styles, with the Grand Prix's additions at the end) */
+:root { --loe-green: #3f8a35; --loe-red: #a32020; --loe-ink: #1d1a16; --loe-paper: #f4efe3; --loe-gold: #c9a227; }
+
+/* chat cards */
+.loe-card { border: 1px solid #0006; border-radius: 6px; overflow: hidden; background: var(--loe-paper); color: var(--loe-ink); font-size: 13px; }
+.loe-card > header { background: var(--loe-ink); color: #f1e7c8; padding: 4px 8px; font-family: "Modesto Condensed", "Signika", serif; font-size: 15px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.loe-card > :not(header) { margin-left: 8px; margin-right: 8px; }
+.loe-card h4 { margin: 8px 8px 2px; border-bottom: 1px solid #0003; font-size: 13px; }
+.loe-card p, .loe-card ul { margin-top: 4px; margin-bottom: 4px; }
+.loe-private { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; background: var(--loe-red); color: #fff; border-radius: 3px; padding: 1px 5px; }
+.loe-gm > header, .loe-keystone > header, .loe-roamer > header, .loe-scene > header, .loe-room > header { border-left: 5px solid var(--loe-red); }
+.loe-keystone > header { background: #2d2440; }
+.loe-roamer > header { background: #4a1c1c; }
+.loe-room > header, .loe-scene > header { background: #24331f; }
+.loe-public > header { border-left: 5px solid var(--loe-green); }
+.loe-law > header { background: var(--loe-green); }
+.loe-law .loe-law, .loe-card .loe-law { border: 2px solid var(--loe-green); border-radius: 6px; padding: 4px 8px; background: #eef6ea; font-size: 14px; }
+.loe-handout > header { background: #5b4a22; }
+.loe-handout img { max-width: 100%; border: none; }
+.loe-cat { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #6b5a3a; }
+.loe-notes { padding-left: 18px; color: #3a2d1a; }
+.loe-link { font-size: 12px; }
+.loe-row { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 8px; }
+.loe-btn { flex: 1 1 auto; width: auto; min-width: 0; line-height: 22px; font-size: 12px; padding: 0 6px; border-radius: 4px; background: #e7dcc2; border: 1px solid #8a7a58; color: var(--loe-ink); cursor: pointer; }
+.loe-btn:hover { background: #f3e6c6; box-shadow: 0 0 4px var(--loe-gold); }
+.loe-btn.primary { background: var(--loe-green); color: #fff; border-color: #234d1e; }
+.loe-btn.danger { background: #f2d6d6; border-color: var(--loe-red); }
+.loe-card .small, .loe-panel small { font-size: 11px; opacity: .8; }
+
+/* journals (the book) */
+.loe-journal { font-family: "Signika", sans-serif; line-height: 1.45; }
+.loe-journal h2, .loe-journal h3 { font-family: "Modesto Condensed", serif; color: #2d4a27; border-bottom: 1px solid #2d4a2755; }
+.loe-journal .readaloud { background: #efe8d6; border-left: 4px solid var(--loe-green); padding: 6px 10px; font-style: italic; margin: 8px 0; }
+.loe-journal .sidebar { background: #e9f0e4; border: 1px solid #9bb98f; border-radius: 6px; padding: 6px 10px; margin: 8px 0; }
+.loe-journal .darker { background: #2a2128; color: #eee; border-radius: 6px; padding: 6px 10px; margin: 8px 0; }
+.loe-journal .darker a { color: #f0c8e8; }
+.loe-journal .secret { background: #f6e5e5; border-left: 4px solid var(--loe-red); padding: 6px 10px; }
+.loe-journal .glance { background: #f2ecdc; border: 1px solid #c8b68a; padding: 6px 10px; border-radius: 6px; }
+.loe-journal .stat { background: #fbf6ea; border: 2px solid #6b5a3a; border-radius: 6px; padding: 6px 10px; margin: 8px 0; }
+.loe-journal table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.loe-journal th { background: #2d4a27; color: #fff; text-align: left; padding: 3px 6px; }
+.loe-journal td { border-bottom: 1px solid #0002; padding: 3px 6px; vertical-align: top; }
+.loe-journal img { max-width: 100%; border: none; }
+.loe-journal .handout { background: #f7f1df; border: 2px dashed #8a7a58; padding: 10px; border-radius: 6px; }
+
+/* the Storyteller's panel */
+.loe-panel .window-content { padding: 8px; overflow-y: auto; }
+.loe-panel h3 { margin: 10px 0 4px; border-bottom: 1px solid #0003; font-size: 14px; }
+.loe-panel .loe-row { margin: 4px 0; }
+.loe-status { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; font-size: 12px; }
+.loe-status > div { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.loe-status span { opacity: .7; min-width: 64px; }
+.loe-status .loe-btn { flex: 0 0 22px; padding: 0; }
+.loe-mini { display: grid; gap: 2px; margin: 8px auto; max-width: 300px; aspect-ratio: 1; }
+.loe-mini > div { position: relative; background: #111; border-radius: 2px; font-size: 9px; color: #fff; display: flex; align-items: center; justify-content: center; }
+.loe-mini > div i { position: absolute; top: 1px; right: 2px; font-style: normal; font-size: 7px; opacity: .7; }
+.loe-mini .cat-lesser { background: #6a5a3c; } .loe-mini .cat-trap { background: #8a3a2a; } .loe-mini .cat-vault { background: #8a7420; }
+.loe-mini .cat-puzzle { background: #3c4f8a; } .loe-mini .cat-river { background: #2a5a7a; } .loe-mini .cat-keystone { background: #5a3a7a; }
+.loe-mini .cat-sanctum { background: #7a2a5a; } .loe-mini .cat-hub { background: #3f8a35; }
+.loe-mini .fixed { outline: 2px solid var(--loe-gold); }
+.loe-mini .keystone { box-shadow: inset 0 0 0 2px #d7b8ff; }
+.loe-mini .pending { animation: loe-pulse 1.2s infinite; }
+.loe-mini .anchored::after { content: "⚓"; position: absolute; bottom: 0; left: 2px; font-size: 8px; }
+@keyframes loe-pulse { 50% { filter: brightness(1.7); } }
+.loe-handouts .loe-btn { flex: 1 1 45%; }
+
+/* 5e roll requests */
+.loe-card.loe-request header { background: #3a2a14; }
+.loe-card .loe-roll { background: #2d4a27; color: #fff; border: 1px solid #1d3018; }
+.loe-card .loe-roll:disabled { opacity: 0.55; }
+.loe-card .loe-result p { margin: 2px 0; }
+/* room cards: read-aloud and folding sections */
+.loe-card .lom-read { background: #efe6cf; border-left: 4px solid #6b5a3a; padding: 6px 9px; margin: 6px 0; font-style: italic; color: #2b2015; }
+.loe-card .lom-read p { margin: 0 0 .35em; }
+.loe-card details.lom-fold { border-top: 1px solid rgba(107, 90, 58, .35); margin: 4px 0; padding-top: 2px; }
+.loe-card details.lom-fold > summary { cursor: pointer; font-weight: 700; color: #4a3a22; font-size: 13px; padding: 2px 0; }
+.loe-card details.lom-fold p, .loe-card details.lom-fold li { font-size: 12.5px; line-height: 1.35; }
+.loe-card details.lom-fold ol { padding-left: 18px; margin: 2px 0; }
+/* panel: turn steps */
+.loe-panel .lom-steps { display: flex; gap: 4px; padding: 0; margin: 4px 0 6px; list-style: none; counter-reset: s; }
+.loe-panel .lom-steps li { flex: 1; font-size: 11px; text-align: center; padding: 4px 2px; border-radius: 4px; background: rgba(0,0,0,.18); opacity: .6; }
+.loe-panel .lom-steps li.now { background: #5b7f3a; color: #fff; opacity: 1; font-weight: 700; }
+.loe-panel .loe-warn { background: rgba(160, 60, 40, .25); padding: 6px; border-radius: 4px; }
+.loe-panel details.lom-fold > summary { cursor: pointer; font-weight: 700; margin: 6px 0 2px; }
+.loe-card li.lom-taken { opacity: .6; text-decoration: line-through; text-decoration-color: rgba(201,162,74,.6); }
+table.lom-share { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.lom-share th { text-align: left; border-bottom: 1px solid #c9a24a; padding: 4px; }
+table.lom-share td { padding: 4px; border-bottom: 1px solid rgba(201,162,74,.25); vertical-align: middle; }
+table.lom-share td:first-child { width: 42px; text-align: center; }
+table.lom-share select { width: 170px; }
+.lom-picks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 2px 0 8px; }
+.lom-pick { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.loe-card.loe-ai { border-color: #8a2a22; }
+.loe-card.loe-ai > header { background: linear-gradient(90deg, rgba(138,42,34,.55), rgba(20,14,10,.2)); }
+
+/* ---------------------------------------------------------------- the Goblin Grand Prix */
+.gp-card > header { background: #24331f; }
+.loe-card.loe-public.gp-card > header { background: #1f2a3a; border-left: 5px solid #c8322b; }
+.gp-card .gp-dash, .gp-panel .gp-dash { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 6px 8px; padding: 4px 6px; background: #1d1a16; color: #f1e7c8; border-radius: 4px; font-size: 12px; }
+.gp-card .gp-dash b, .gp-panel .gp-dash b { color: #f2c94c; }
+.gp-card .gp-branch { margin: 4px 8px; padding: 4px 8px; border-left: 4px solid #2f6fb0; background: #eef1f6; font-size: 12.5px; }
+.gp-table { width: calc(100% - 16px); margin: 4px 8px; border-collapse: collapse; font-size: 12px; }
+.gp-table td, .gp-table th { border-bottom: 1px solid #0002; padding: 2px 4px; text-align: left; }
+.gp-table th { background: #2d4a27; color: #fff; }
+.gp-table tr.gp-crew td { font-weight: 700; background: #f2e6c8; }
+.gp-done { display: inline-block; font-size: 11.5px; color: #3f6a2a; margin: 2px 6px 2px 0; }
+.gp-stack .loe-btn { flex: 1 1 100%; text-align: left; }
+.gp-choice { flex: 1 1 100%; font-size: 12px; margin-top: 4px; }
+.gp-panel .gp-step { background: #f2e6c8; color: #1d1a16; border-left: 4px solid #c8322b; padding: 4px 8px; }
+.gp-panel .gp-st { min-width: 120px; align-self: center; }
+.gp-panel .loe-warn { color: #a32020; }
+.gp-dialog label { display: block; margin: 4px 0; }
+.gp-dialog label.gp-check { font-size: 12.5px; }
+.gp-dialog fieldset { margin: 6px 0; padding: 4px 8px; }
+.gp-dialog select, .gp-dialog input[type=number], .gp-dialog input[type=text] { width: 100%; }
